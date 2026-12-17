@@ -32,7 +32,10 @@ export default function RivalCards({ bots }: { bots: Bot[] }) {
                     >
                         <div className="fx-tilt-body portrait-body">
                             <div className="portrait-art">
-                                <span className="portrait-glow" aria-hidden="true" />
+                                <span
+                                    className="portrait-glow"
+                                    aria-hidden="true"
+                                />
                                 <img
                                     src={`/img/renders/${bot.sprite ?? 'rival'}-512.webp`}
                                     srcSet={`/img/renders/${bot.sprite ?? 'rival'}-256.webp 256w, /img/renders/${bot.sprite ?? 'rival'}-512.webp 512w`}

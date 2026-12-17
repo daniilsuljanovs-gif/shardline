@@ -129,7 +129,9 @@ export default function SiteFooter() {
             </div>
 
             <div className="border-t border-seam">
-                <div className={`${wrap} flex flex-col items-start justify-between gap-4 py-6 text-sm text-haze md:flex-row md:items-center`}>
+                <div
+                    className={`${wrap} flex flex-col items-start justify-between gap-4 py-6 text-sm text-haze md:flex-row md:items-center`}
+                >
                     <p className="max-w-3xl">
                         © {year} {site.company.name}. All rights reserved.
                         Prices in {site.currency.code},{' '}

@@ -67,10 +67,7 @@ export default function WaveHud({ waves }: { waves: Wave[] }) {
                               (sections.length - 1),
                       )
                     : 0;
-            railRef.current?.style.setProperty(
-                '--wave-p',
-                progress.toFixed(4),
-            );
+            railRef.current?.style.setProperty('--wave-p', progress.toFixed(4));
             document.documentElement.dataset.wave = String(index + 1);
         };
         const onScroll = () => {
@@ -124,13 +121,18 @@ export default function WaveHud({ waves }: { waves: Wave[] }) {
                                 type="button"
                                 className="wave-tick"
                                 data-on={i <= current ? '' : undefined}
-                                aria-current={i === current ? 'step' : undefined}
+                                aria-current={
+                                    i === current ? 'step' : undefined
+                                }
                                 onClick={() => go(item.id)}
                             >
                                 <span className="sr-only">
                                     Wave {i + 1}: {item.label}
                                 </span>
-                                <span className="wave-tick-name" aria-hidden="true">
+                                <span
+                                    className="wave-tick-name"
+                                    aria-hidden="true"
+                                >
                                     {item.label}
                                 </span>
                             </button>

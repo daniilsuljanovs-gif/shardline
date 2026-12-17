@@ -83,10 +83,22 @@ export default function GameplayReel({ gameplay }: { gameplay: Gameplay }) {
 
             <div className="shell mt-10">
                 <figure className="reel-frame">
-                    <span className="reel-corner reel-corner-tl" aria-hidden="true" />
-                    <span className="reel-corner reel-corner-tr" aria-hidden="true" />
-                    <span className="reel-corner reel-corner-bl" aria-hidden="true" />
-                    <span className="reel-corner reel-corner-br" aria-hidden="true" />
+                    <span
+                        className="reel-corner reel-corner-tl"
+                        aria-hidden="true"
+                    />
+                    <span
+                        className="reel-corner reel-corner-tr"
+                        aria-hidden="true"
+                    />
+                    <span
+                        className="reel-corner reel-corner-bl"
+                        aria-hidden="true"
+                    />
+                    <span
+                        className="reel-corner reel-corner-br"
+                        aria-hidden="true"
+                    />
                     <video
                         ref={videoRef}
                         className="reel-video"
@@ -113,14 +125,31 @@ export default function GameplayReel({ gameplay }: { gameplay: Gameplay }) {
                         type="button"
                         className="reel-toggle"
                         onClick={toggle}
-                        aria-label={playing ? 'Pause the recording' : 'Play the recording'}
+                        aria-label={
+                            playing
+                                ? 'Pause the recording'
+                                : 'Play the recording'
+                        }
                     >
                         {playing ? (
-                            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                                <path d="M7 5h4v14H7zM13 5h4v14h-4z" fill="currentColor" />
+                            <svg
+                                viewBox="0 0 24 24"
+                                width="22"
+                                height="22"
+                                aria-hidden="true"
+                            >
+                                <path
+                                    d="M7 5h4v14H7zM13 5h4v14h-4z"
+                                    fill="currentColor"
+                                />
                             </svg>
                         ) : (
-                            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                            <svg
+                                viewBox="0 0 24 24"
+                                width="22"
+                                height="22"
+                                aria-hidden="true"
+                            >
                                 <path d="M8 5l11 7-11 7z" fill="currentColor" />
                             </svg>
                         )}

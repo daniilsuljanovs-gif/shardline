@@ -110,7 +110,7 @@ export default function AchievementsPage({
                         >
                             <h2
                                 id={`group-${group}`}
-                                className="flex items-center gap-3 self-start text-4xl uppercase sm:text-5xl lg:sticky lg:text-[clamp(1.75rem,3.1vw,2.6rem)] lg:top-24 lg:col-span-3 lg:pt-8"
+                                className="flex items-center gap-3 self-start text-4xl uppercase sm:text-5xl lg:sticky lg:top-24 lg:col-span-3 lg:pt-8 lg:text-[clamp(1.75rem,3.1vw,2.6rem)]"
                             >
                                 <Icon
                                     className="size-7 shrink-0 text-amber"
@@ -170,7 +170,7 @@ function Badge({
                     loading="lazy"
                     className={cn(
                         'relative size-20 object-contain',
-                        locked && 'opacity-85 saturate-[0.35] brightness-125',
+                        locked && 'opacity-85 brightness-125 saturate-[0.35]',
                     )}
                     style={
                         metal

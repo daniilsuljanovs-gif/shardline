@@ -443,13 +443,24 @@
     pointer-events: none;
     background:
         linear-gradient(180deg, rgb(13 17 34 / 0.55) 0%, transparent 22%),
-        linear-gradient(0deg, #121a33 0%, rgb(18 26 51 / 0.9) 38%, rgb(18 26 51 / 0.55) 55%, transparent 72%);
+        linear-gradient(
+            0deg,
+            #121a33 0%,
+            rgb(18 26 51 / 0.9) 38%,
+            rgb(18 26 51 / 0.55) 55%,
+            transparent 72%
+        );
 }
 
 @media (min-width: 768px) {
     .hero-shade {
         background:
-            linear-gradient(90deg, rgb(13 17 34 / 0.92) 0%, rgb(13 17 34 / 0.55) 34%, transparent 58%),
+            linear-gradient(
+                90deg,
+                rgb(13 17 34 / 0.92) 0%,
+                rgb(13 17 34 / 0.55) 34%,
+                transparent 58%
+            ),
             linear-gradient(0deg, #121a33 0%, transparent 28%);
     }
 }
@@ -483,7 +494,11 @@
     position: absolute;
     inset: 0;
     opacity: 0;
-    background: radial-gradient(28rem 30rem at 52% 40%, rgb(196 181 253 / 0.55), transparent 70%);
+    background: radial-gradient(
+        28rem 30rem at 52% 40%,
+        rgb(196 181 253 / 0.55),
+        transparent 70%
+    );
     mix-blend-mode: screen;
 }
 
@@ -532,7 +547,8 @@
     }
     100% {
         opacity: 0;
-        transform: translate3d(calc((var(--i) - 2.5) * 14px), -42svh, 0) scale(0.4);
+        transform: translate3d(calc((var(--i) - 2.5) * 14px), -42svh, 0)
+            scale(0.4);
     }
 }
 

@@ -99,7 +99,7 @@ return [
         'poster_mobile_widths' => [480, 768],
         'poster_mobile_size' => [840, 1080],
         'poster_alt' => 'A prospector drone flies past a floating crystal mine in a lightning storm',
-        // "30 seconds of a run" block: a recording of a real run (tests/record-gameplay.mjs).
+        // "30 seconds of a run" block: a recording of a real run.
         'gameplay' => [
             'mp4' => '/video/gameplay.mp4',
             'webm' => '/video/gameplay.webm',

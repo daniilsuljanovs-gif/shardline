@@ -156,7 +156,9 @@ export default function SiteHeader() {
         <header className="site-header sticky top-0 z-40 border-b border-seam/70 bg-basalt/85 backdrop-blur-md">
             {/* Scroll progress, shown on the home page only (home-motion.css) */}
             <span className="fx-progress" aria-hidden="true" />
-            <div className={`site-header-row flex h-16 items-center gap-8 ${isHome ? 'shell' : 'mx-auto max-w-6xl px-4 sm:px-6'}`}>
+            <div
+                className={`site-header-row flex h-16 items-center gap-8 ${isHome ? 'shell' : 'mx-auto max-w-6xl px-4 sm:px-6'}`}
+            >
                 <Link
                     href="/"
                     aria-label={`${site.name} home`}

@@ -1,694 +1,694 @@
 {
- "frames": {
-  "hero-prospector": {
-   "frame": {
-    "x": 290,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-ember": {
-   "frame": {
-    "x": 348,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-glacier": {
-   "frame": {
-    "x": 406,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-voidglass": {
-   "frame": {
-    "x": 0,
-    "y": 138,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "rival": {
-   "frame": {
-    "x": 406,
-    "y": 196,
-    "w": 52,
-    "h": 52
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 52,
-    "h": 52
-   },
-   "sourceSize": {
-    "w": 52,
-    "h": 52
-   }
-  },
-  "enemy-mite": {
-   "frame": {
-    "x": 256,
-    "y": 254,
-    "w": 34,
-    "h": 34
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 34,
-    "h": 34
-   },
-   "sourceSize": {
-    "w": 34,
-    "h": 34
-   }
-  },
-  "enemy-driller": {
-   "frame": {
-    "x": 208,
-    "y": 254,
-    "w": 46,
-    "h": 46
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 46,
-    "h": 46
-   },
-   "sourceSize": {
-    "w": 46,
-    "h": 46
-   }
-  },
-  "enemy-spitter": {
-   "frame": {
-    "x": 108,
-    "y": 254,
-    "w": 48,
-    "h": 48
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 48,
-    "h": 48
-   },
-   "sourceSize": {
-    "w": 48,
-    "h": 48
-   }
-  },
-  "enemy-bulwark": {
-   "frame": {
-    "x": 216,
-    "y": 0,
-    "w": 72,
-    "h": 72
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 72,
-    "h": 72
-   },
-   "sourceSize": {
-    "w": 72,
-    "h": 72
-   }
-  },
-  "enemy-hive": {
-   "frame": {
-    "x": 138,
-    "y": 0,
-    "w": 76,
-    "h": 76
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 76,
-    "h": 76
-   },
-   "sourceSize": {
-    "w": 76,
-    "h": 76
-   }
-  },
-  "enemy-overseer": {
-   "frame": {
-    "x": 0,
-    "y": 0,
-    "w": 136,
-    "h": 136
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 136,
-    "h": 136
-   },
-   "sourceSize": {
-    "w": 136,
-    "h": 136
-   }
-  },
-  "bolt": {
-   "frame": {
-    "x": 376,
-    "y": 254,
-    "w": 22,
-    "h": 22
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 22,
-    "h": 22
-   },
-   "sourceSize": {
-    "w": 22,
-    "h": 22
-   }
-  },
-  "lance": {
-   "frame": {
-    "x": 158,
-    "y": 254,
-    "w": 48,
-    "h": 48
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 48,
-    "h": 48
-   },
-   "sourceSize": {
-    "w": 48,
-    "h": 48
-   }
-  },
-  "seeker": {
-   "frame": {
-    "x": 324,
-    "y": 254,
-    "w": 24,
-    "h": 24
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 24,
-    "h": 24
-   },
-   "sourceSize": {
-    "w": 24,
-    "h": 24
-   }
-  },
-  "slag": {
-   "frame": {
-    "x": 400,
-    "y": 254,
-    "w": 22,
-    "h": 22
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 22,
-    "h": 22
-   },
-   "sourceSize": {
-    "w": 22,
-    "h": 22
-   }
-  },
-  "shard": {
-   "frame": {
-    "x": 350,
-    "y": 254,
-    "w": 24,
-    "h": 24
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 24,
-    "h": 24
-   },
-   "sourceSize": {
-    "w": 24,
-    "h": 24
-   }
-  },
-  "rival-2": {
-   "frame": {
-    "x": 58,
-    "y": 138,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "rival-3": {
-   "frame": {
-    "x": 0,
-    "y": 254,
-    "w": 52,
-    "h": 52
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 52,
-    "h": 52
-   },
-   "sourceSize": {
-    "w": 52,
-    "h": 52
-   }
-  },
-  "rival-4": {
-   "frame": {
-    "x": 54,
-    "y": 254,
-    "w": 52,
-    "h": 52
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 52,
-    "h": 52
-   },
-   "sourceSize": {
-    "w": 52,
-    "h": 52
-   }
-  },
-  "pellet": {
-   "frame": {
-    "x": 424,
-    "y": 254,
-    "w": 14,
-    "h": 14
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 14,
-    "h": 14
-   },
-   "sourceSize": {
-    "w": 14,
-    "h": 14
-   }
-  },
-  "pickup-repair": {
-   "frame": {
-    "x": 292,
-    "y": 254,
-    "w": 30,
-    "h": 30
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 30,
-    "h": 30
-   },
-   "sourceSize": {
-    "w": 30,
-    "h": 30
-   }
-  },
-  "hero-rustbelt": {
-   "frame": {
-    "x": 116,
-    "y": 138,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-verdant": {
-   "frame": {
-    "x": 174,
-    "y": 138,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-stormcell": {
-   "frame": {
-    "x": 232,
-    "y": 138,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-bonewhite": {
-   "frame": {
-    "x": 290,
-    "y": 138,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-nightshift": {
-   "frame": {
-    "x": 348,
-    "y": 138,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-goldrush": {
-   "frame": {
-    "x": 406,
-    "y": 138,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-dawnbreaker": {
-   "frame": {
-    "x": 0,
-    "y": 196,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-gilded_prospector": {
-   "frame": {
-    "x": 58,
-    "y": 196,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-leviathan_gold": {
-   "frame": {
-    "x": 116,
-    "y": 196,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-longhaul_gold": {
-   "frame": {
-    "x": 174,
-    "y": 196,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-diamond_prospector": {
-   "frame": {
-    "x": 232,
-    "y": 196,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-stormglass_diamond": {
-   "frame": {
-    "x": 290,
-    "y": 196,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  },
-  "hero-charter_diamond": {
-   "frame": {
-    "x": 348,
-    "y": 196,
-    "w": 56,
-    "h": 56
-   },
-   "rotated": false,
-   "trimmed": false,
-   "spriteSourceSize": {
-    "x": 0,
-    "y": 0,
-    "w": 56,
-    "h": 56
-   },
-   "sourceSize": {
-    "w": 56,
-    "h": 56
-   }
-  }
- },
- "meta": {
-  "app": "atlas",
-  "image": "atlas.png",
-  "format": "RGBA8888",
-  "size": {
-   "w": 512,
-   "h": 512
-  },
-  "scale": "1"
- }
+    "frames": {
+        "hero-prospector": {
+            "frame": {
+                "x": 290,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-ember": {
+            "frame": {
+                "x": 348,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-glacier": {
+            "frame": {
+                "x": 406,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-voidglass": {
+            "frame": {
+                "x": 0,
+                "y": 138,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "rival": {
+            "frame": {
+                "x": 406,
+                "y": 196,
+                "w": 52,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 52,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 52,
+                "h": 52
+            }
+        },
+        "enemy-mite": {
+            "frame": {
+                "x": 256,
+                "y": 254,
+                "w": 34,
+                "h": 34
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 34,
+                "h": 34
+            },
+            "sourceSize": {
+                "w": 34,
+                "h": 34
+            }
+        },
+        "enemy-driller": {
+            "frame": {
+                "x": 208,
+                "y": 254,
+                "w": 46,
+                "h": 46
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 46,
+                "h": 46
+            },
+            "sourceSize": {
+                "w": 46,
+                "h": 46
+            }
+        },
+        "enemy-spitter": {
+            "frame": {
+                "x": 108,
+                "y": 254,
+                "w": 48,
+                "h": 48
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 48,
+                "h": 48
+            }
+        },
+        "enemy-bulwark": {
+            "frame": {
+                "x": 216,
+                "y": 0,
+                "w": 72,
+                "h": 72
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 72,
+                "h": 72
+            },
+            "sourceSize": {
+                "w": 72,
+                "h": 72
+            }
+        },
+        "enemy-hive": {
+            "frame": {
+                "x": 138,
+                "y": 0,
+                "w": 76,
+                "h": 76
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 76,
+                "h": 76
+            },
+            "sourceSize": {
+                "w": 76,
+                "h": 76
+            }
+        },
+        "enemy-overseer": {
+            "frame": {
+                "x": 0,
+                "y": 0,
+                "w": 136,
+                "h": 136
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 136,
+                "h": 136
+            },
+            "sourceSize": {
+                "w": 136,
+                "h": 136
+            }
+        },
+        "bolt": {
+            "frame": {
+                "x": 376,
+                "y": 254,
+                "w": 22,
+                "h": 22
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 22,
+                "h": 22
+            },
+            "sourceSize": {
+                "w": 22,
+                "h": 22
+            }
+        },
+        "lance": {
+            "frame": {
+                "x": 158,
+                "y": 254,
+                "w": 48,
+                "h": 48
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 48,
+                "h": 48
+            },
+            "sourceSize": {
+                "w": 48,
+                "h": 48
+            }
+        },
+        "seeker": {
+            "frame": {
+                "x": 324,
+                "y": 254,
+                "w": 24,
+                "h": 24
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 24,
+                "h": 24
+            },
+            "sourceSize": {
+                "w": 24,
+                "h": 24
+            }
+        },
+        "slag": {
+            "frame": {
+                "x": 400,
+                "y": 254,
+                "w": 22,
+                "h": 22
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 22,
+                "h": 22
+            },
+            "sourceSize": {
+                "w": 22,
+                "h": 22
+            }
+        },
+        "shard": {
+            "frame": {
+                "x": 350,
+                "y": 254,
+                "w": 24,
+                "h": 24
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 24,
+                "h": 24
+            },
+            "sourceSize": {
+                "w": 24,
+                "h": 24
+            }
+        },
+        "rival-2": {
+            "frame": {
+                "x": 58,
+                "y": 138,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "rival-3": {
+            "frame": {
+                "x": 0,
+                "y": 254,
+                "w": 52,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 52,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 52,
+                "h": 52
+            }
+        },
+        "rival-4": {
+            "frame": {
+                "x": 54,
+                "y": 254,
+                "w": 52,
+                "h": 52
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 52,
+                "h": 52
+            },
+            "sourceSize": {
+                "w": 52,
+                "h": 52
+            }
+        },
+        "pellet": {
+            "frame": {
+                "x": 424,
+                "y": 254,
+                "w": 14,
+                "h": 14
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 14,
+                "h": 14
+            },
+            "sourceSize": {
+                "w": 14,
+                "h": 14
+            }
+        },
+        "pickup-repair": {
+            "frame": {
+                "x": 292,
+                "y": 254,
+                "w": 30,
+                "h": 30
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 30,
+                "h": 30
+            },
+            "sourceSize": {
+                "w": 30,
+                "h": 30
+            }
+        },
+        "hero-rustbelt": {
+            "frame": {
+                "x": 116,
+                "y": 138,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-verdant": {
+            "frame": {
+                "x": 174,
+                "y": 138,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-stormcell": {
+            "frame": {
+                "x": 232,
+                "y": 138,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-bonewhite": {
+            "frame": {
+                "x": 290,
+                "y": 138,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-nightshift": {
+            "frame": {
+                "x": 348,
+                "y": 138,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-goldrush": {
+            "frame": {
+                "x": 406,
+                "y": 138,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-dawnbreaker": {
+            "frame": {
+                "x": 0,
+                "y": 196,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-gilded_prospector": {
+            "frame": {
+                "x": 58,
+                "y": 196,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-leviathan_gold": {
+            "frame": {
+                "x": 116,
+                "y": 196,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-longhaul_gold": {
+            "frame": {
+                "x": 174,
+                "y": 196,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-diamond_prospector": {
+            "frame": {
+                "x": 232,
+                "y": 196,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-stormglass_diamond": {
+            "frame": {
+                "x": 290,
+                "y": 196,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        },
+        "hero-charter_diamond": {
+            "frame": {
+                "x": 348,
+                "y": 196,
+                "w": 56,
+                "h": 56
+            },
+            "rotated": false,
+            "trimmed": false,
+            "spriteSourceSize": {
+                "x": 0,
+                "y": 0,
+                "w": 56,
+                "h": 56
+            },
+            "sourceSize": {
+                "w": 56,
+                "h": 56
+            }
+        }
+    },
+    "meta": {
+        "app": "atlas",
+        "image": "atlas.png",
+        "format": "RGBA8888",
+        "size": {
+            "w": 512,
+            "h": 512
+        },
+        "scale": "1"
+    }
 }

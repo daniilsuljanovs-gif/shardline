@@ -69,7 +69,9 @@ function fullyUpgraded(upgrades: ShowcaseItem[]) {
         {
             label: 'Repair',
             base: 'none',
-            max: total('regen') ? `${total('regen')} hull / ${RULES.regenEvery} s` : 'none',
+            max: total('regen')
+                ? `${total('regen')} hull / ${RULES.regenEvery} s`
+                : 'none',
         },
     ];
 }
@@ -120,8 +122,8 @@ export default function Hangar({ showcase }: { showcase: Showcase }) {
                     </h2>
                     <p className="max-w-[60ch] text-lg text-cloud/85 lg:col-span-6 lg:pt-2">
                         Between runs your drone sits on the pad. Pick a skin,
-                        fit upgrades and choose a weapon. {skins.length} skins in
-                        all: most come from the hangar, the Gold and Diamond
+                        fit upgrades and choose a weapon. {skins.length} skins
+                        in all: most come from the hangar, the Gold and Diamond
                         ones only from achievements.
                     </p>
                 </div>
@@ -229,7 +231,9 @@ export default function Hangar({ showcase }: { showcase: Showcase }) {
                                     className="size-14"
                                 />
                                 <div>
-                                    <p className="font-semibold">{weapon.title}</p>
+                                    <p className="font-semibold">
+                                        {weapon.title}
+                                    </p>
                                     <p className="text-sm text-haze">
                                         {weapon.description}
                                     </p>

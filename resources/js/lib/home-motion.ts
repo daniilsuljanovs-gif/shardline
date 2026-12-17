@@ -14,8 +14,6 @@ import '../../css/home-motion.css';
 
 type Cleanup = () => void;
 
-const ENTER = 'cubic-bezier(0.16, 1, 0.3, 1)';
-
 function listen<K extends keyof HTMLElementEventMap>(
     cleanups: Cleanup[],
     target: HTMLElement | Window,

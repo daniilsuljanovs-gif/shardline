@@ -42,7 +42,7 @@ test('achievement tiers resolve "all" to the total number of upgrade levels', fu
 });
 
 test('achievement badges and the season picture point to files that exist', function () {
-    $content = app(App\Services\Game\WorldContent::class);
+    $content = app(WorldContent::class);
     $badges = array_column($content->achievements()['list'], 'badge');
 
     expect($badges)->each->toStartWith('/img/achievements/ach-')

@@ -389,7 +389,7 @@ export default function HomeHero({
             {decorate && <HeroDepth />}
             <span ref={flashRef} className="hero-flash" aria-hidden="true" />
 
-            <div className="shell relative pt-28 pb-12 lg:pb-[clamp(3rem,8svh,6rem)]">
+            <div className="relative shell pt-28 pb-12 lg:pb-[clamp(3rem,8svh,6rem)]">
                 <div className="relative w-fit">
                     <span
                         ref={ghostRef}
@@ -532,7 +532,12 @@ export default function HomeHero({
             </div>
             <a href="#game" className="hero-cue" aria-label="Scroll to wave 1">
                 <span>Wave 1</span>
-                <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+                <svg
+                    viewBox="0 0 24 24"
+                    width="20"
+                    height="20"
+                    aria-hidden="true"
+                >
                     <path
                         d="M5 9l7 7 7-7"
                         fill="none"

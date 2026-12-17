@@ -35,7 +35,10 @@ export default function Progression({ showcase }: { showcase: Showcase }) {
                 </p>
                 <ul className="mt-5 grid gap-x-8 gap-y-4 sm:grid-cols-2">
                     {upgrades.map((upgrade) => (
-                        <li key={upgrade.key} className="flex items-center gap-3">
+                        <li
+                            key={upgrade.key}
+                            className="flex items-center gap-3"
+                        >
                             <img
                                 src={`/img/icons/icon-${upgrade.key}.webp`}
                                 alt=""
@@ -50,19 +53,29 @@ export default function Progression({ showcase }: { showcase: Showcase }) {
                                         {upgrade.title}
                                     </span>
                                     <span className="text-sm text-amber tabular-nums">
-                                        {perLevel(upgrade.stat, upgrade.per_level)}
+                                        {perLevel(
+                                            upgrade.stat,
+                                            upgrade.per_level,
+                                        )}
                                     </span>
                                 </p>
                                 <span className="sr-only">
                                     {upgrade.levels} levels
                                 </span>
                                 <span className="prog-pips" aria-hidden="true">
-                                    {Array.from({ length: upgrade.levels }, (_, i) => (
-                                        <span
-                                            key={i}
-                                            style={{ '--i': i } as CSSProperties}
-                                        />
-                                    ))}
+                                    {Array.from(
+                                        { length: upgrade.levels },
+                                        (_, i) => (
+                                            <span
+                                                key={i}
+                                                style={
+                                                    {
+                                                        '--i': i,
+                                                    } as CSSProperties
+                                                }
+                                            />
+                                        ),
+                                    )}
                                 </span>
                             </div>
                         </li>
@@ -74,8 +87,11 @@ export default function Progression({ showcase }: { showcase: Showcase }) {
                         {perks.map((perk, i) => (
                             <span key={perk.key}>
                                 <span className="text-cloud">{perk.title}</span>{' '}
-                                ({perk.description.replace(/\.$/, '').toLowerCase()})
-                                {i < perks.length - 1 ? ', ' : '.'}
+                                (
+                                {perk.description
+                                    .replace(/\.$/, '')
+                                    .toLowerCase()}
+                                ){i < perks.length - 1 ? ', ' : '.'}
                             </span>
                         ))}
                     </p>
@@ -99,7 +115,9 @@ export default function Progression({ showcase }: { showcase: Showcase }) {
                             }
                         >
                             <span className="prog-level-n">{step.level}</span>
-                            <span className="prog-level-label">{step.label}</span>
+                            <span className="prog-level-label">
+                                {step.label}
+                            </span>
                         </li>
                     ))}
                 </ol>

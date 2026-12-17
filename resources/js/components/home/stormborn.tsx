@@ -67,10 +67,10 @@ export default function Stormborn() {
                         Meet the Stormborn
                     </h2>
                     <p className="max-w-[60ch] text-lg text-cloud/85 lg:col-span-6 lg:pt-2">
-                        The storm over the mine has come alive. Crystal creatures
-                        rise from the clouds in waves, and every wave brings more
-                        of them. Every fifth wave, something the size of a
-                        platform comes up with them.
+                        The storm over the mine has come alive. Crystal
+                        creatures rise from the clouds in waves, and every wave
+                        brings more of them. Every fifth wave, something the
+                        size of a platform comes up with them.
                     </p>
                 </div>
             </div>
@@ -83,7 +83,12 @@ export default function Stormborn() {
                         <li
                             key={kind}
                             className="portrait-card"
-                            style={{ '--i': i, '--c': enemyGlow[kind] } as CSSProperties}
+                            style={
+                                {
+                                    '--i': i,
+                                    '--c': enemyGlow[kind],
+                                } as CSSProperties
+                            }
                             data-boss={kind === 'overseer' ? '' : undefined}
                         >
                             <div className="portrait-body">
