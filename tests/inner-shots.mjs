@@ -22,7 +22,7 @@ const ctx = await browser.newContext({
 });
 const page = await ctx.newPage();
 await page.goto(`${base}/login`);
-await page.getByLabel('Email').fill('reviewer@shardline-arena.com');
+await page.getByLabel('Email').fill('reviewer@shard-line.com');
 await page
     .getByLabel('Password', { exact: true })
     .fill(env.REVIEWER_PASSWORD ?? '');

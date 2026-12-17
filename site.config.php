@@ -22,7 +22,7 @@ return [
     'tagline' => 'Drone arena shooter in the storm skies',
 
     // Domain without protocol. new-site.ps1 replaces it.
-    'domain' => 'shardline-arena.com',
+    'domain' => 'shard-line.com',
 
     // Seller. Must match the acquirer application letter for letter.
     'company' => [
@@ -35,14 +35,14 @@ return [
 
     // Support contacts. The email must be on the site domain.
     'support' => [
-        'email' => 'info@shardline-arena.com',
+        'email' => 'info@shard-line.com',
         'hours' => 'Monday to Friday, 09:00 to 18:00 (CET)',
         'reply_within' => '2 business days',
     ],
 
     // Address the emails are sent from (domain of the site).
     'mail_from' => [
-        'address' => 'no-reply@shardline-arena.com',
+        'address' => 'no-reply@shard-line.com',
         'name' => 'Shardline',
     ],
 
@@ -127,7 +127,7 @@ return [
     ],
 
     // Text on the cardholder statement.
-    'descriptor' => 'SHARDLINE-ARENA.COM',
+    'descriptor' => 'SHARD-LINE.COM',
 
     // Payment driver: demo (test page, no real money) or the provider driver later.
     'payment' => [
@@ -284,7 +284,7 @@ return [
 
     // Test account for the acquirer reviewer (created by the seeder).
     'reviewer' => [
-        'email' => env('REVIEWER_EMAIL', 'reviewer@shardline-arena.com'),
+        'email' => env('REVIEWER_EMAIL', 'reviewer@shard-line.com'),
         'password' => env('REVIEWER_PASSWORD'), // only in .env
     ],
 ];

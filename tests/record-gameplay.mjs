@@ -9,7 +9,7 @@ const env = Object.fromEntries(
     fs.readFileSync('.env', 'utf8').split(/\r?\n/).filter((l) => /^[A-Z_]+=/.test(l))
         .map((l) => { const i = l.indexOf('='); return [l.slice(0, i), l.slice(i + 1).replace(/^"|"$/g, '')]; }),
 );
-const email = 'reviewer@shardline-arena.com';
+const email = 'reviewer@shard-line.com';
 const browser = await chromium.launch();
 const size = { width: 1600, height: 1200 };
 const login = await browser.newContext({ viewport: size });

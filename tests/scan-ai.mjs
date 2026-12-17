@@ -29,7 +29,7 @@ const scan = async (label) => {
 };
 await scan('guest');
 await page.goto(`${base}/login`);
-await page.getByLabel('Email').fill('reviewer@shardline-arena.com');
+await page.getByLabel('Email').fill('reviewer@shard-line.com');
 await page.getByLabel('Password', { exact: true }).fill(env.REVIEWER_PASSWORD ?? '');
 await page.getByRole('button', { name: /log in|sign in/i }).click();
 await page.waitForURL((u) => !u.pathname.startsWith('/login'), { timeout: 15000 });
