@@ -1,0 +1,591 @@
+/*
+ * Home hero: the intro scene (ship reveals the name) and the ship hovering beside the title.
+ * Loaded with the home page itself, because these rules shape the first screen.
+ * The final state is the static state: the intro (hero-intro.ts) only animates towards it.
+ */
+
+/* Outline copy of the name under the real h1: readable from the first frame of the intro */
+.hero-title-ghost {
+    position: absolute;
+    inset: 0;
+    color: transparent;
+    -webkit-text-stroke: 1.5px rgb(233 237 246 / 0.55);
+    opacity: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
+/*
+ * First frame of the intro, before hero-intro.ts starts (it starts after the first paint,
+ * so measuring the title never delays the hero picture). Each rule equals the first
+ * keyframe of its animation; data-intro-done (set at the end) switches them off.
+ */
+[data-intro='full']:not([data-intro-done]) .hero-title-ghost {
+    opacity: 0.8;
+}
+
+[data-intro='short']:not([data-intro-done]) .hero-title-ghost {
+    opacity: 0.6;
+}
+
+:is([data-intro='full'], [data-intro='short']):not([data-intro-done])
+    :is(#hero-title, .hero-shard, .hero-crack) {
+    mask-image: linear-gradient(90deg, #000 45%, transparent 55%);
+    mask-size: 300% 100%;
+    mask-repeat: no-repeat;
+    mask-position: 82.5% 0;
+}
+
+:is([data-intro='full'], [data-intro='short']):not([data-intro-done])
+    :is(.hero-ship-mover, [data-intro-rise]) {
+    opacity: 0;
+}
+
+/* Amber crack across the letters: shown only while the ship passes, then gone */
+.hero-crack {
+    position: absolute;
+    top: 34%;
+    left: -1%;
+    width: 102%;
+    height: 30%;
+    color: #fbbf24;
+    opacity: 0;
+    pointer-events: none;
+    filter: drop-shadow(0 0 6px rgb(245 158 11 / 0.9));
+}
+
+/* Storm light behind the scene: one soft flash at the start of the intro */
+.hero-flash {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0;
+    pointer-events: none;
+    background:
+        radial-gradient(
+            38rem 22rem at 74% 6%,
+            rgb(186 230 253 / 0.5),
+            transparent 70%
+        ),
+        radial-gradient(
+            20rem 14rem at 30% 0%,
+            rgb(186 230 253 / 0.22),
+            transparent 70%
+        );
+    mix-blend-mode: screen;
+}
+
+/*
+ * Box of the ship in its final place. The size is reserved from the start (aspect-ratio),
+ * so neither the image nor the intro moves anything around it.
+ */
+.hero-ship-slot {
+    /* Which way the ship faces at rest: -1 mirrors the picture (nose to the right) */
+    --ship-face: -1;
+    position: absolute;
+    left: -0.25rem;
+    bottom: calc(100% + 0.5rem);
+    width: clamp(5.5rem, 26vw, 9rem);
+    aspect-ratio: 480 / 383;
+    pointer-events: none;
+}
+
+/* Wide screens: above the end of the name, nose turned back towards it, clear of the letters */
+@media (min-width: 1024px) {
+    .hero-ship-slot {
+        --ship-face: 1;
+        bottom: calc(100% + 0.5rem);
+        left: auto;
+        right: -1rem;
+        width: clamp(8rem, 11vw, 12rem);
+    }
+}
+
+.hero-ship-mover,
+.hero-ship-flip,
+.hero-ship-bob {
+    position: absolute;
+    inset: 0;
+}
+
+.hero-ship-flip {
+    transform: scaleX(var(--ship-face));
+}
+
+.hero-ship-bob img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 10px 18px rgb(8 10 22 / 0.55));
+}
+
+/* Engine light over the exhaust of the drawn ship (upper right of the picture) */
+.hero-ship-engine {
+    position: absolute;
+    top: 0;
+    left: 60%;
+    width: 38%;
+    height: 34%;
+    border-radius: 50%;
+    background: radial-gradient(
+        closest-side,
+        rgb(254 240 138 / 0.85),
+        rgb(245 158 11 / 0.45) 50%,
+        transparent
+    );
+    mix-blend-mode: screen;
+    opacity: 0.55;
+}
+
+/* Amber trail of the fly-in, pointing back from the ship centre */
+.hero-ship-trail {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 280%;
+    height: 12%;
+    border-radius: 999px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgb(245 158 11 / 0.18) 35%,
+        rgb(251 191 36 / 0.9)
+    );
+    filter: blur(2px);
+    opacity: 0;
+    transform: translate(-100%, -50%) rotate(38deg);
+    transform-origin: 100% 50%;
+}
+
+@keyframes hero-bob {
+    0%,
+    100% {
+        transform: translate3d(0, 0, 0) rotate(0deg);
+    }
+    50% {
+        transform: translate3d(0, -7px, 0) rotate(-1.5deg);
+    }
+}
+
+@keyframes hero-engine {
+    from {
+        opacity: 0.35;
+        transform: scale(0.92);
+    }
+    to {
+        opacity: 0.8;
+        transform: scale(1.04);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .hero-ship-bob {
+        animation: hero-bob 3.8s ease-in-out infinite;
+    }
+
+    .hero-ship-engine {
+        animation: hero-engine 1.3s ease-in-out infinite alternate;
+    }
+
+    /* Off screen: the loops wait (class set by the motion module) */
+    .fx-off .hero-ship-bob,
+    .fx-off .hero-ship-engine {
+        animation-play-state: paused;
+    }
+}
+
+/*
+ * "How to play" picture: a small arena with the drone, a Stormborn, bolts, crystals and a
+ * mini board. These rules are the still frame (no motion, or no scroll-driven animations);
+ * home-motion.css turns it into the pinned scene that rebuilds with the scroll.
+ */
+.run-steps {
+    display: grid;
+    gap: 1.75rem;
+}
+
+.run-ticks {
+    display: none;
+}
+
+.run-picture {
+    display: grid;
+    gap: 0.75rem;
+}
+
+.run-arena {
+    position: relative;
+    container-type: size;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    border: 1px solid #2e3753;
+    background: #1d2336;
+    clip-path: polygon(
+        22px 0,
+        100% 0,
+        100% calc(100% - 22px),
+        calc(100% - 22px) 100%,
+        0 100%,
+        0 22px
+    );
+}
+
+.run-floor,
+.run-shade {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.run-floor {
+    object-fit: cover;
+    opacity: 0.55;
+}
+
+.run-shade {
+    background: radial-gradient(
+        120% 90% at 50% 60%,
+        transparent 30%,
+        rgb(16 20 42 / 0.85)
+    );
+}
+
+.run-ship,
+.run-enemy,
+.run-rival {
+    position: absolute;
+    filter: drop-shadow(0 6px 10px rgb(8 10 22 / 0.6));
+}
+
+.run-ship {
+    left: calc(50% - 11cqh);
+    bottom: 6cqh;
+    width: 22cqh;
+    height: 22cqh;
+}
+
+.run-rival {
+    bottom: 14cqh;
+    width: 13cqh;
+    height: 13cqh;
+    opacity: 0.85;
+}
+
+.run-rival-l {
+    left: 14%;
+}
+
+.run-rival-r {
+    right: 14%;
+}
+
+.run-enemy {
+    left: calc(50% - 11cqh);
+    top: 7cqh;
+    width: 22cqh;
+    height: 22cqh;
+}
+
+.run-bolt {
+    position: absolute;
+    left: calc(50% - 0.7cqh);
+    bottom: calc(32cqh + var(--i) * 12cqh);
+    width: 1.4cqh;
+    height: 6cqh;
+    border-radius: 999px;
+    background: linear-gradient(#fde68a, #f59e0b);
+    box-shadow: 0 0 1.6cqh rgb(245 158 11 / 0.8);
+}
+
+/* Crystal pickups: drawn diamonds (they count toward score only, not the coin) */
+.run-crystal {
+    position: absolute;
+    left: calc(50% - 1.6cqh);
+    bottom: 14cqh;
+    width: 3.2cqh;
+    height: 3.2cqh;
+    rotate: 45deg;
+    background: linear-gradient(135deg, #e9d5ff, #a855f7 55%, #f59e0b);
+    box-shadow: 0 0 1.4cqh rgb(168 85 247 / 0.7);
+    translate: var(--rest-x) var(--rest-y);
+}
+
+.run-crystal:nth-child(1 of .run-crystal) {
+    --rest-x: -26cqh;
+    --rest-y: -6cqh;
+    --from-x: -14cqh;
+    --from-y: -50cqh;
+}
+.run-crystal:nth-child(2 of .run-crystal) {
+    --rest-x: 24cqh;
+    --rest-y: -10cqh;
+    --from-x: 9cqh;
+    --from-y: -58cqh;
+}
+.run-crystal:nth-child(3 of .run-crystal) {
+    --rest-x: -18cqh;
+    --rest-y: -24cqh;
+    --from-x: -4cqh;
+    --from-y: -64cqh;
+}
+.run-crystal:nth-child(4 of .run-crystal) {
+    --rest-x: 18cqh;
+    --rest-y: -26cqh;
+    --from-x: 16cqh;
+    --from-y: -46cqh;
+}
+.run-crystal:nth-child(5 of .run-crystal) {
+    --rest-x: 34cqh;
+    --rest-y: 2cqh;
+    --from-x: -20cqh;
+    --from-y: -40cqh;
+}
+
+.run-burst {
+    position: absolute;
+    left: calc(50% - 16cqh);
+    top: 2cqh;
+    width: 32cqh;
+    height: 32cqh;
+    border-radius: 50%;
+    background: radial-gradient(
+        closest-side,
+        rgb(254 243 199 / 0.9),
+        rgb(245 158 11 / 0.55) 40%,
+        rgb(168 85 247 / 0.25) 70%,
+        transparent
+    );
+    opacity: 0;
+}
+
+.run-board {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    align-items: center;
+    border: 1px solid #2e3753;
+    background: rgb(29 35 54 / 0.7);
+    padding: 0.75rem 1rem;
+    font-size: 0.875rem;
+}
+
+.run-score {
+    display: grid;
+    gap: 0.4rem;
+    color: #9aa5c0;
+}
+
+.run-score-track {
+    display: block;
+    height: 0.5rem;
+    overflow: hidden;
+    background: #2e3753;
+}
+
+.run-score-fill {
+    display: block;
+    height: 100%;
+    background: linear-gradient(90deg, #d97706, #fbbf24);
+    transform: scaleX(0.72);
+    transform-origin: 0 50%;
+}
+
+.run-rows {
+    display: grid;
+}
+
+.run-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    height: 1.6rem;
+    padding: 0 0.5rem;
+    color: #9aa5c0;
+}
+
+.run-you {
+    color: #e9edf6;
+    font-weight: 600;
+    background: rgb(245 158 11 / 0.15);
+    box-shadow: inset 2px 0 #f59e0b;
+}
+
+.run-ai {
+    border-radius: 0.25rem;
+    background: #334155;
+    padding: 0 0.35rem;
+    font-size: 0.625rem;
+    color: #f1f5f9;
+}
+
+/* ---------- Task 11: the hero fills the first screen ---------- */
+
+/* Same box as .hero-boot in app.blade.php, so the server poster moves in without a shift */
+.hero-full {
+    height: max(34rem, calc(100svh - 4rem));
+}
+
+.hero-poster-img {
+    object-position: 50% 50%;
+}
+
+@media (min-width: 768px) {
+    .hero-poster-img {
+        object-position: 62% 50%;
+    }
+}
+
+/* Dark left third for the title, and a fade into the first wave below */
+.hero-shade {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(180deg, rgb(13 17 34 / 0.55) 0%, transparent 22%),
+        linear-gradient(0deg, #121a33 0%, rgb(18 26 51 / 0.9) 38%, rgb(18 26 51 / 0.55) 55%, transparent 72%);
+}
+
+@media (min-width: 768px) {
+    .hero-shade {
+        background:
+            linear-gradient(90deg, rgb(13 17 34 / 0.92) 0%, rgb(13 17 34 / 0.55) 34%, transparent 58%),
+            linear-gradient(0deg, #121a33 0%, transparent 28%);
+    }
+}
+
+/* Live layers (rain, lightning, sparks) while the video is not playing */
+.hero-live {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+[data-video='on'] .hero-live {
+    display: none;
+}
+
+.hero-rain {
+    position: absolute;
+    inset: -20% -10% 0;
+    opacity: 0.35;
+    background-image: repeating-linear-gradient(
+        104deg,
+        transparent 0 22px,
+        rgb(196 210 255 / 0.35) 22px 23px,
+        transparent 23px 61px
+    );
+    background-size: 100% 140px;
+}
+
+.hero-bolt {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    background: radial-gradient(28rem 30rem at 52% 40%, rgb(196 181 253 / 0.55), transparent 70%);
+    mix-blend-mode: screen;
+}
+
+.hero-spark {
+    position: absolute;
+    bottom: 12%;
+    left: calc(46% + var(--i) * 6%);
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #fbbf24;
+    box-shadow: 0 0 10px 2px rgb(245 158 11 / 0.8);
+    opacity: 0;
+}
+
+@keyframes hero-rain {
+    to {
+        transform: translate3d(-36px, 140px, 0);
+    }
+}
+
+@keyframes hero-bolt {
+    0%,
+    86%,
+    100% {
+        opacity: 0;
+    }
+    88% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 0.2;
+    }
+    92% {
+        opacity: 0.85;
+    }
+}
+
+@keyframes hero-spark {
+    0% {
+        opacity: 0;
+        transform: translate3d(0, 0, 0) scale(1);
+    }
+    15% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: translate3d(calc((var(--i) - 2.5) * 14px), -42svh, 0) scale(0.4);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .hero-rain {
+        animation: hero-rain 0.9s linear infinite;
+    }
+
+    .hero-bolt {
+        animation: hero-bolt 7s linear infinite 1.5s;
+    }
+
+    .hero-spark {
+        animation: hero-spark calc(4s + var(--i) * 0.7s) ease-out infinite;
+        animation-delay: calc(var(--i) * 0.9s);
+    }
+}
+
+/* "Wave 1" cue at the bottom edge of the hero */
+.hero-cue {
+    position: absolute;
+    left: 50%;
+    bottom: 1.25rem;
+    display: none;
+    align-items: center;
+    gap: 0.35rem;
+    translate: -50% 0;
+    font-family: var(--font-display);
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: rgb(233 237 246 / 0.8);
+}
+
+.hero-cue:hover {
+    color: #fbbf24;
+}
+
+@media (min-width: 1024px) {
+    .hero-cue {
+        display: flex;
+    }
+}
+
+@keyframes hero-cue {
+    50% {
+        transform: translateY(5px);
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .hero-cue svg {
+        animation: hero-cue 1.8s ease-in-out infinite;
+    }
+}
