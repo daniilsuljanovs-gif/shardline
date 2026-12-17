@@ -13,9 +13,15 @@ test('legal pages use values from the site config', function () {
     $html = $this->get('/legal/terms')->viewData('page')['props']['html'];
 
     expect($html)->toContain(config('site.company.name'))
-        ->toContain(config('site.descriptor'))
+        ->not->toContain('Statement descriptor')
         ->toContain('Belarus')
         ->not->toContain('lorem');
+});
+
+test('the payment and delivery page names the card statement descriptor', function () {
+    $html = $this->get('/legal/delivery')->viewData('page')['props']['html'];
+
+    expect($html)->toContain(config('site.descriptor'));
 });
 
 test('site config is shared with every page', function () {
