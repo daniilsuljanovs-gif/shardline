@@ -42,7 +42,7 @@ return [
 
     // Address the emails are sent from (domain of the site).
     'mail_from' => [
-        'address' => 'no-reply@shard-line.com',
+        'address' => 'info@shard-line.com',
         'name' => 'Shardline',
     ],
 
